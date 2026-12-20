@@ -1,0 +1,28 @@
+name: Data correction
+description: A label, translation or legal wording is wrong or missing
+labels: [data]
+body:
+  - type: input
+    id: item
+    attributes:
+      label: Which allergen or additive?
+      placeholder: e.g. lupin
+    validations:
+      required: true
+  - type: dropdown
+    id: lang
+    attributes:
+      label: Language
+      options: [de, en, tr, ar, it, el, other]
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Current text and suggested correction
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (link to the legal text or an authority, if available)

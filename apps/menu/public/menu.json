@@ -1,0 +1,134 @@
+{
+  "$comment": "Fictional demo data. Allergens and additives here are examples only - every restaurant must enter its own, checked information.",
+  "restaurant": {
+    "name": "Demo Bistro",
+    "tagline": {
+      "de": "Frisch gekocht, um die Ecke.",
+      "en": "Freshly cooked, around the corner."
+    },
+    "currency": "EUR",
+    "defaultLang": "de",
+    "languages": ["de", "en", "tr", "ar", "it", "el"]
+  },
+  "categories": [
+    {
+      "id": "starters",
+      "name": { "de": "Vorspeisen", "en": "Starters", "tr": "Başlangıçlar", "ar": "المقبلات", "it": "Antipasti", "el": "Ορεκτικά" },
+      "items": [
+        {
+          "id": "hummus",
+          "name": { "de": "Hummus mit Fladenbrot", "en": "Hummus with flatbread", "tr": "Pide ile humus" },
+          "description": { "de": "Kichererbsen, Tahini, Zitrone, Olivenöl", "en": "Chickpeas, tahini, lemon, olive oil", "tr": "Nohut, tahin, limon, zeytinyağı" },
+          "price": 6.5,
+          "allergens": ["gluten", "sesame"],
+          "tags": ["vegan"]
+        },
+        {
+          "id": "soup",
+          "name": { "de": "Linsensuppe", "en": "Lentil soup", "tr": "Mercimek çorbası" },
+          "description": { "de": "Rote Linsen, Karotte, Sellerie, Kreuzkümmel", "en": "Red lentils, carrot, celery, cumin", "tr": "Kırmızı mercimek, havuç, kereviz, kimyon" },
+          "price": 5.9,
+          "allergens": ["celery"],
+          "tags": ["vegan"]
+        },
+        {
+          "id": "olives",
+          "name": { "de": "Schwarze Oliven", "en": "Black olives" },
+          "description": { "de": "Mit Kräutern und Knoblauch", "en": "With herbs and garlic" },
+          "price": 4.5,
+          "allergens": [],
+          "additives": ["blackened"],
+          "tags": ["vegan"]
+        }
+      ]
+    },
+    {
+      "id": "mains",
+      "name": { "de": "Hauptgerichte", "en": "Mains", "tr": "Ana yemekler", "ar": "الأطباق الرئيسية", "it": "Piatti principali", "el": "Κυρίως πιάτα" },
+      "items": [
+        {
+          "id": "schnitzel",
+          "name": { "de": "Schnitzel mit Kartoffelsalat", "en": "Schnitzel with potato salad" },
+          "description": { "de": "Paniertes Schweineschnitzel, hausgemachter Kartoffelsalat mit Senf", "en": "Breaded pork schnitzel, homemade potato salad with mustard" },
+          "price": 15.9,
+          "allergens": ["gluten", "eggs", "mustard"]
+        },
+        {
+          "id": "salmon",
+          "name": { "de": "Lachs vom Grill", "en": "Grilled salmon" },
+          "description": { "de": "Mit Ofengemüse und Joghurt-Dill-Sauce", "en": "With roasted vegetables and yoghurt-dill sauce" },
+          "price": 18.5,
+          "allergens": ["fish", "milk"]
+        },
+        {
+          "id": "currywurst",
+          "name": { "de": "Currywurst mit Pommes", "en": "Currywurst with fries" },
+          "description": { "de": "Hausgemachte Currysauce", "en": "Homemade curry sauce" },
+          "price": 9.5,
+          "allergens": ["mustard", "celery"],
+          "additives": ["preservative", "phosphate", "flavour-enhancer"],
+          "tags": ["spicy"]
+        },
+        {
+          "id": "pasta",
+          "name": { "de": "Pasta mit Pesto", "en": "Pasta with pesto", "it": "Pasta al pesto" },
+          "description": { "de": "Basilikum, Pinienkerne, Cashews, Parmesan", "en": "Basil, pine nuts, cashews, parmesan", "it": "Basilico, pinoli, anacardi, parmigiano" },
+          "price": 12.9,
+          "allergens": ["gluten", "eggs", "milk", "nuts"],
+          "tags": ["vegetarian"]
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "name": { "de": "Desserts", "en": "Desserts", "tr": "Tatlılar", "ar": "الحلويات", "it": "Dolci", "el": "Επιδόρπια" },
+      "items": [
+        {
+          "id": "baklava",
+          "name": { "de": "Baklava", "en": "Baklava", "tr": "Baklava", "ar": "بقلاوة", "el": "Μπακλαβάς" },
+          "description": { "de": "Mit Pistazien und Sirup", "en": "With pistachios and syrup", "tr": "Antep fıstıklı, şerbetli" },
+          "price": 4.9,
+          "allergens": ["gluten", "milk", "nuts"],
+          "tags": ["vegetarian"]
+        },
+        {
+          "id": "fruit",
+          "name": { "de": "Obstsalat", "en": "Fruit salad" },
+          "description": { "de": "Saisonales Obst mit Minze", "en": "Seasonal fruit with mint" },
+          "price": 4.5,
+          "allergens": [],
+          "tags": ["vegan"]
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "name": { "de": "Getränke", "en": "Drinks", "tr": "İçecekler", "ar": "المشروبات", "it": "Bevande", "el": "Ποτά" },
+      "items": [
+        {
+          "id": "lemonade",
+          "name": { "de": "Hausgemachte Limonade", "en": "Homemade lemonade" },
+          "description": { "de": "Zitrone, Minze, 0,4 l", "en": "Lemon, mint, 0.4 l" },
+          "price": 4.2,
+          "allergens": [],
+          "tags": ["vegan"]
+        },
+        {
+          "id": "cola-zero",
+          "name": { "de": "Cola ohne Zucker", "en": "Sugar-free cola" },
+          "description": { "de": "0,33 l", "en": "0.33 l" },
+          "price": 3.5,
+          "allergens": [],
+          "additives": ["colour", "sweeteners", "phenylalanine"]
+        },
+        {
+          "id": "white-wine",
+          "name": { "de": "Weißwein", "en": "White wine" },
+          "description": { "de": "Trocken, 0,2 l", "en": "Dry, 0.2 l" },
+          "price": 6.5,
+          "allergens": ["sulphites"]
+        }
+      ]
+    }
+  ]
+}

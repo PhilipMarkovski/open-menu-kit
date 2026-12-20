@@ -1,0 +1,21 @@
+{
+  "name": "@open-menu-kit/menu",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A free, static, multilingual digital menu with allergen filter. No backend.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "eu-food-allergens": "0.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vite": "^5.4.0"
+  }
+}

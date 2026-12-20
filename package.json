@@ -1,0 +1,19 @@
+{
+  "name": "open-menu-kit",
+  "private": true,
+  "description": "Open-source building blocks for small restaurants: EU allergen and additive data in six languages, plus a free, static, multilingual digital menu.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w eu-food-allergens && npm run build -w @open-menu-kit/menu",
+    "test": "npm run test -w eu-food-allergens",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "dev": "npm run build -w eu-food-allergens && npm run dev -w @open-menu-kit/menu"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

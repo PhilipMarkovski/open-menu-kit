@@ -1,0 +1,53 @@
+{
+  "name": "eu-food-allergens",
+  "version": "0.1.0",
+  "description": "The 14 EU food allergens (Regulation (EU) No 1169/2011, Annex II) and German additive labels (LMZDV § 5) with translations in German, English, Turkish, Arabic, Italian and Greek. Framework-agnostic, typed, zero dependencies.",
+  "keywords": [
+    "allergens",
+    "food",
+    "restaurant",
+    "menu",
+    "eu",
+    "lmiv",
+    "fic",
+    "1169/2011",
+    "additives",
+    "zusatzstoffe",
+    "i18n",
+    "gastronomy"
+  ],
+  "license": "MIT",
+  "author": "Philip Markovski",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^2.1.9"
+  }
+}

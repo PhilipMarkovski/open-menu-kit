@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fbf9f4" />
+    <title>Speisekarte</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231f6f78'/></svg>" />
+  </head>
+  <body>
+    <a class="skip" href="#menu">Zur Speisekarte springen</a>
+    <header class="top">
+      <div class="top__inner">
+        <div>
+          <h1 class="title" id="restaurant-name">…</h1>
+          <p class="tagline" id="tagline"></p>
+        </div>
+        <label class="lang">
+          <span class="visually-hidden" id="lang-label">Sprache</span>
+          <select id="lang-select" aria-labelledby="lang-label"></select>
+        </label>
+      </div>
+      <p class="table-badge" id="table-badge" hidden></p>
+      <nav class="cats" id="category-nav" aria-label="Kategorien"></nav>
+    </header>
+
+    <section class="filter" aria-labelledby="filter-title">
+      <h2 class="filter__title" id="filter-title"></h2>
+      <div class="chips" id="filter-chips"></div>
+      <button class="reset" id="filter-reset" type="button" hidden></button>
+    </section>
+
+    <main id="menu" class="menu" tabindex="-1"></main>
+
+    <footer class="legend" id="legend"></footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
