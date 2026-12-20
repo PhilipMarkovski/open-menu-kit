@@ -18,6 +18,15 @@
   ],
   "license": "MIT",
   "author": "Philip Markovski",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PhilipMarkovski/open-menu-kit.git",
+    "directory": "packages/eu-food-allergens"
+  },
+  "homepage": "https://github.com/PhilipMarkovski/open-menu-kit#readme",
+  "bugs": {
+    "url": "https://github.com/PhilipMarkovski/open-menu-kit/issues"
+  },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
