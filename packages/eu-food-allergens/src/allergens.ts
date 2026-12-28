@@ -6,7 +6,8 @@ import type { Allergen } from './types';
  * Source: https://eur-lex.europa.eu/eli/reg/2011/1169/oj
  *
  * German and English texts follow the official language versions.
- * Turkish, Arabic, Italian and Greek are drafts that still need native review
+ * Turkish, Arabic, Italian, Greek and Spanish are drafts that still need native review
+ * (Spanish allergen descriptions follow the official Spanish Annex II wording).
  * (see `translationStatus`). Descriptions are shortened; the exemptions listed
  * in Annex II (e.g. glucose syrups based on wheat) are not repeated here.
  */
@@ -22,6 +23,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'حبوب تحتوي على الغلوتين',
       it: 'Cereali contenenti glutine',
       el: 'Δημητριακά που περιέχουν γλουτένη',
+      es: 'Cereales que contengan gluten',
     },
     description: {
       de: 'Glutenhaltiges Getreide, namentlich Weizen (wie Dinkel und Khorasan-Weizen), Roggen, Gerste, Hafer oder Hybridstämme davon, sowie daraus hergestellte Erzeugnisse',
@@ -30,6 +32,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'الحبوب المحتوية على الغلوتين، وهي القمح (مثل الحنطة وقمح خراسان) والجاودار والشعير والشوفان أو سلالاتها الهجينة، والمنتجات المشتقة منها',
       it: 'Cereali contenenti glutine, cioè grano (come farro e grano khorasan), segale, orzo, avena o i loro ceppi ibridati e prodotti derivati',
       el: 'Δημητριακά που περιέχουν γλουτένη, δηλαδή σιτάρι (όπως όλυρα και σιτάρι khorasan), σίκαλη, κριθάρι, βρώμη ή υβριδικά στελέχη τους, και προϊόντα με βάση αυτά',
+      es: 'Cereales que contengan gluten, a saber: trigo (como espelta y trigo khorasan), centeno, cebada, avena o sus variedades híbridas y productos derivados',
     },
   },
   {
@@ -43,6 +46,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'القشريات',
       it: 'Crostacei',
       el: 'Καρκινοειδή',
+      es: 'Crustáceos',
     },
     description: {
       de: 'Krebstiere und Krebstiererzeugnisse',
@@ -51,6 +55,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'القشريات والمنتجات المصنوعة منها',
       it: 'Crostacei e prodotti a base di crostacei',
       el: 'Καρκινοειδή και προϊόντα με βάση τα καρκινοειδή',
+      es: 'Crustáceos y productos a base de crustáceos',
     },
   },
   {
@@ -64,6 +69,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'البيض',
       it: 'Uova',
       el: 'Αυγά',
+      es: 'Huevos',
     },
     description: {
       de: 'Eier und Eiererzeugnisse',
@@ -72,6 +78,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'البيض والمنتجات المصنوعة منه',
       it: 'Uova e prodotti a base di uova',
       el: 'Αυγά και προϊόντα με βάση τα αυγά',
+      es: 'Huevos y productos a base de huevos',
     },
   },
   {
@@ -85,6 +92,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'الأسماك',
       it: 'Pesce',
       el: 'Ψάρια',
+      es: 'Pescado',
     },
     description: {
       de: 'Fische und Fischerzeugnisse',
@@ -93,6 +101,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'الأسماك والمنتجات المصنوعة منها',
       it: 'Pesce e prodotti a base di pesce',
       el: 'Ψάρια και προϊόντα με βάση τα ψάρια',
+      es: 'Pescado y productos a base de pescado',
     },
   },
   {
@@ -106,6 +115,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'الفول السوداني',
       it: 'Arachidi',
       el: 'Αράπικα φιστίκια',
+      es: 'Cacahuetes',
     },
     description: {
       de: 'Erdnüsse und Erdnusserzeugnisse',
@@ -114,6 +124,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'الفول السوداني والمنتجات المصنوعة منه',
       it: 'Arachidi e prodotti a base di arachidi',
       el: 'Αράπικα φιστίκια και προϊόντα με βάση τα αράπικα φιστίκια',
+      es: 'Cacahuetes y productos a base de cacahuetes',
     },
   },
   {
@@ -127,6 +138,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'فول الصويا',
       it: 'Soia',
       el: 'Σόγια',
+      es: 'Soja',
     },
     description: {
       de: 'Sojabohnen und Sojabohnenerzeugnisse',
@@ -135,6 +147,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'فول الصويا والمنتجات المصنوعة منه',
       it: 'Soia e prodotti a base di soia',
       el: 'Σόγια και προϊόντα με βάση τη σόγια',
+      es: 'Soja y productos a base de soja',
     },
   },
   {
@@ -148,6 +161,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'الحليب (بما في ذلك اللاكتوز)',
       it: 'Latte (incluso lattosio)',
       el: 'Γάλα (και λακτόζη)',
+      es: 'Leche (incluida la lactosa)',
     },
     description: {
       de: 'Milch und Milcherzeugnisse (einschließlich Laktose)',
@@ -156,6 +170,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'الحليب والمنتجات المصنوعة منه (بما في ذلك اللاكتوز)',
       it: 'Latte e prodotti a base di latte (incluso lattosio)',
       el: 'Γάλα και προϊόντα με βάση το γάλα (συμπεριλαμβανομένης της λακτόζης)',
+      es: 'Leche y productos a base de leche (incluida la lactosa)',
     },
   },
   {
@@ -169,6 +184,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'المكسرات الشجرية',
       it: 'Frutta a guscio',
       el: 'Καρποί με κέλυφος',
+      es: 'Frutos de cáscara',
     },
     description: {
       de: 'Schalenfrüchte, namentlich Mandeln, Haselnüsse, Walnüsse, Kaschunüsse, Pecannüsse, Paranüsse, Pistazien, Macadamia- oder Queenslandnüsse, sowie daraus hergestellte Erzeugnisse',
@@ -177,6 +193,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'المكسرات الشجرية، وهي اللوز والبندق والجوز والكاجو وجوز البقان والجوز البرازيلي والفستق الحلبي وجوز المكاديميا، والمنتجات المصنوعة منها',
       it: 'Frutta a guscio, vale a dire mandorle, nocciole, noci, noci di acagiù, noci di pecan, noci del Brasile, pistacchi, noci macadamia o noci del Queensland, e i loro prodotti',
       el: 'Καρποί με κέλυφος, δηλαδή αμύγδαλα, φουντούκια, καρύδια, κάσιους, καρύδια πεκάν, καρύδια Βραζιλίας, φιστίκια, καρύδια μακαντέμια ή Κουίνσλαντ, και προϊόντα τους',
+      es: 'Frutos de cáscara, es decir: almendras, avellanas, nueces, anacardos, pacanas, nueces de Brasil, pistachos, nueces macadamia o nueces de Australia y productos derivados',
     },
   },
   {
@@ -190,6 +207,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'الكرفس',
       it: 'Sedano',
       el: 'Σέλινο',
+      es: 'Apio',
     },
     description: {
       de: 'Sellerie und Sellerieerzeugnisse',
@@ -198,6 +216,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'الكرفس والمنتجات المصنوعة منه',
       it: 'Sedano e prodotti a base di sedano',
       el: 'Σέλινο και προϊόντα με βάση το σέλινο',
+      es: 'Apio y productos a base de apio',
     },
   },
   {
@@ -211,6 +230,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'الخردل',
       it: 'Senape',
       el: 'Μουστάρδα',
+      es: 'Mostaza',
     },
     description: {
       de: 'Senf und Senferzeugnisse',
@@ -219,6 +239,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'الخردل والمنتجات المصنوعة منه',
       it: 'Senape e prodotti a base di senape',
       el: 'Μουστάρδα και προϊόντα με βάση τη μουστάρδα',
+      es: 'Mostaza y productos a base de mostaza',
     },
   },
   {
@@ -232,6 +253,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'السمسم',
       it: 'Sesamo',
       el: 'Σουσάμι',
+      es: 'Sésamo',
     },
     description: {
       de: 'Sesamsamen und Sesamsamenerzeugnisse',
@@ -240,6 +262,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'بذور السمسم والمنتجات المصنوعة منها',
       it: 'Semi di sesamo e prodotti a base di semi di sesamo',
       el: 'Σπόροι σησαμιού και προϊόντα με βάση το σησάμι',
+      es: 'Granos de sésamo y productos a base de granos de sésamo',
     },
   },
   {
@@ -253,6 +276,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'ثاني أكسيد الكبريت والكبريتيتات',
       it: 'Anidride solforosa e solfiti',
       el: 'Διοξείδιο του θείου και θειώδη',
+      es: 'Dióxido de azufre y sulfitos',
     },
     description: {
       de: 'Schwefeldioxid und Sulphite in Konzentrationen von mehr als 10 mg/kg oder 10 mg/l als insgesamt vorhandenes SO2',
@@ -261,6 +285,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'ثاني أكسيد الكبريت والكبريتيتات بتركيزات تزيد عن 10 ملغ/كغ أو 10 ملغ/لتر من إجمالي SO2',
       it: 'Anidride solforosa e solfiti in concentrazioni superiori a 10 mg/kg o 10 mg/litro in termini di SO2 totale',
       el: 'Διοξείδιο του θείου και θειώδη σε συγκεντρώσεις άνω των 10 mg/kg ή 10 mg/λίτρο, εκφραζόμενα ως SO2',
+      es: 'Dióxido de azufre y sulfitos en concentraciones superiores a 10 mg/kg o 10 mg/litro en términos de SO2 total',
     },
   },
   {
@@ -274,6 +299,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'الترمس',
       it: 'Lupini',
       el: 'Λούπινο',
+      es: 'Altramuces',
     },
     description: {
       de: 'Lupinen und Lupinenerzeugnisse',
@@ -282,6 +308,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'الترمس والمنتجات المصنوعة منه',
       it: 'Lupini e prodotti a base di lupini',
       el: 'Λούπινο και προϊόντα με βάση το λούπινο',
+      es: 'Altramuces y productos a base de altramuces',
     },
   },
   {
@@ -295,6 +322,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'الرخويات',
       it: 'Molluschi',
       el: 'Μαλάκια',
+      es: 'Moluscos',
     },
     description: {
       de: 'Weichtiere und Weichtiererzeugnisse',
@@ -303,6 +331,7 @@ export const allergens: readonly Allergen[] = [
       ar: 'الرخويات والمنتجات المصنوعة منها',
       it: 'Molluschi e prodotti a base di molluschi',
       el: 'Μαλάκια και προϊόντα με βάση τα μαλάκια',
+      es: 'Moluscos y productos a base de moluscos',
     },
   },
 ];
