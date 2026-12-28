@@ -26,6 +26,7 @@ export const additives: readonly Additive[] = [
       ar: 'يحتوي على ملوّن',
       it: 'con colorante',
       el: 'με χρωστική',
+      es: 'con colorante',
     },
   },
   {
@@ -40,6 +41,7 @@ export const additives: readonly Additive[] = [
       ar: 'يحتوي على مادة حافظة',
       it: 'con conservante',
       el: 'με συντηρητικό',
+      es: 'con conservante',
     },
   },
   {
@@ -54,6 +56,7 @@ export const additives: readonly Additive[] = [
       ar: 'يحتوي على مضاد أكسدة',
       it: 'con antiossidante',
       el: 'με αντιοξειδωτικό',
+      es: 'con antioxidante',
     },
   },
   {
@@ -68,6 +71,7 @@ export const additives: readonly Additive[] = [
       ar: 'يحتوي على ملح معالجة بالنتريت',
       it: 'con sale nitritato',
       el: 'με άλας νιτρωδών',
+      es: 'con sal de curado con nitrito',
     },
   },
   {
@@ -82,6 +86,7 @@ export const additives: readonly Additive[] = [
       ar: 'يحتوي على النترات',
       it: 'con nitrato',
       el: 'με νιτρικά',
+      es: 'con nitrato',
     },
   },
   {
@@ -96,6 +101,7 @@ export const additives: readonly Additive[] = [
       ar: 'يحتوي على ملح معالجة بالنتريت والنترات',
       it: 'con sale nitritato e nitrato',
       el: 'με άλας νιτρωδών και νιτρικά',
+      es: 'con sal de curado con nitrito y nitrato',
     },
   },
   {
@@ -110,6 +116,7 @@ export const additives: readonly Additive[] = [
       ar: 'يحتوي على مُحسِّن نكهة',
       it: 'con esaltatore di sapidità',
       el: 'με ενισχυτικό γεύσης',
+      es: 'con potenciador del sabor',
     },
   },
   {
@@ -125,6 +132,7 @@ export const additives: readonly Additive[] = [
       ar: 'مُسوَّدة',
       it: 'annerito',
       el: 'μαυρισμένο',
+      es: 'ennegrecido',
     },
   },
   {
@@ -140,6 +148,7 @@ export const additives: readonly Additive[] = [
       ar: 'مُشمَّعة سطحيًا',
       it: 'cerato',
       el: 'κερωμένο',
+      es: 'encerado',
     },
   },
   {
@@ -155,6 +164,7 @@ export const additives: readonly Additive[] = [
       ar: 'يحتوي على فوسفات',
       it: 'con fosfato',
       el: 'με φωσφορικά',
+      es: 'con fosfato',
     },
   },
   {
@@ -169,6 +179,7 @@ export const additives: readonly Additive[] = [
       ar: 'يحتوي على مُحلّيات',
       it: 'con edulcorante/i',
       el: 'με γλυκαντική(-ές) ουσία(-ες)',
+      es: 'con edulcorante(s)',
     },
   },
   {
@@ -183,6 +194,7 @@ export const additives: readonly Additive[] = [
       ar: 'مُحضَّر من {sweeteners}',
       it: 'a base di {sweeteners}',
       el: 'με βάση {sweeteners}',
+      es: 'a base de {sweeteners}',
     },
   },
   {
@@ -198,6 +210,7 @@ export const additives: readonly Additive[] = [
       ar: 'يحتوي على مصدر للفينيل ألانين',
       it: 'contiene una fonte di fenilalanina',
       el: 'περιέχει πηγή φαινυλαλανίνης',
+      es: 'contiene una fuente de fenilalanina',
     },
   },
   {
@@ -213,6 +226,7 @@ export const additives: readonly Additive[] = [
       ar: 'قد يكون له تأثير مُليّن عند الإفراط في تناوله',
       it: 'un consumo eccessivo può avere effetti lassativi',
       el: 'η υπερβολική κατανάλωση μπορεί να έχει καθαρτικά αποτελέσματα',
+      es: 'un consumo excesivo puede producir efectos laxantes',
     },
   },
 ];
