@@ -1,7 +1,7 @@
 {
   "name": "eu-food-allergens",
   "version": "0.1.0",
-  "description": "The 14 EU food allergens (Regulation (EU) No 1169/2011, Annex II) and German additive labels (LMZDV § 5) with translations in German, English, Turkish, Arabic, Italian and Greek. Framework-agnostic, typed, zero dependencies.",
+  "description": "The 14 EU food allergens (Regulation (EU) No 1169/2011, Annex II) and German additive labels (LMZDV § 5) with translations in German, English, Turkish, Arabic, Italian, Greek and Spanish. Framework-agnostic, typed, zero dependencies.",
   "keywords": [
     "allergens",
     "food",
