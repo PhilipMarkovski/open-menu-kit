@@ -1,5 +1,5 @@
 /** Supported languages (ISO 639-1). */
-export type Lang = 'de' | 'en' | 'tr' | 'ar' | 'it' | 'el';
+export type Lang = 'de' | 'en' | 'tr' | 'ar' | 'it' | 'el' | 'es';
 
 /** A text in every supported language. */
 export type Translations = Record<Lang, string>;

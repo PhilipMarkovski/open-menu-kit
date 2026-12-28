@@ -21,7 +21,7 @@ export type {
 } from './types';
 
 /** All supported languages. */
-export const LANGUAGES: readonly Lang[] = ['de', 'en', 'tr', 'ar', 'it', 'el'];
+export const LANGUAGES: readonly Lang[] = ['de', 'en', 'tr', 'ar', 'it', 'el', 'es'];
 
 /** Languages written right-to-left. */
 export const RTL_LANGUAGES: readonly Lang[] = ['ar'];
@@ -34,6 +34,7 @@ export const translationStatus: Readonly<Record<Lang, TranslationStatus>> = {
   ar: 'needs-review',
   it: 'needs-review',
   el: 'needs-review',
+  es: 'needs-review',
 };
 
 /** "Contains" prefix for allergen lines. */
@@ -44,6 +45,7 @@ export const containsPrefix: Readonly<Record<Lang, string>> = {
   ar: 'يحتوي على',
   it: 'Contiene',
   el: 'Περιέχει',
+  es: 'Contiene',
 };
 
 const allergenById = new Map<AllergenId, Allergen>(allergens.map((a) => [a.id, a]));

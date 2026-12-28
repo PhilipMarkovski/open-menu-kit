@@ -122,6 +122,23 @@ export const ui: Record<Lang, UiTexts> = {
     vegan: 'vegan',
     spicy: 'πικάντικο',
   },
+  es: {
+    languageName: 'Español',
+    language: 'Idioma',
+    filterTitle: 'Ocultar platos que contengan',
+    resetFilter: 'Restablecer filtro',
+    noResults: 'Ningún plato coincide con tu filtro.',
+    allergensHeading: 'Alérgenos',
+    additivesHeading: 'Aditivos',
+    table: 'Mesa',
+    categories: 'Categorías',
+    skip: 'Saltar a la carta',
+    askStaff: 'Si tienes alergias o intolerancias, pregunta a nuestro equipo.',
+    translationFallback: 'Algunos platos aún no están traducidos.',
+    vegetarian: 'vegetariano',
+    vegan: 'vegano',
+    spicy: 'picante',
+  },
 };
 
 /** Locale used for price formatting per language. */
@@ -132,4 +149,5 @@ export const locales: Record<Lang, string> = {
   ar: 'ar-u-nu-latn',
   it: 'it-IT',
   el: 'el-GR',
+  es: 'es-ES',
 };

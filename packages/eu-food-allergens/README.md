@@ -1,6 +1,6 @@
 # eu-food-allergens
 
-The 14 EU food allergens ([Regulation (EU) No 1169/2011, Annex II](https://eur-lex.europa.eu/eli/reg/2011/1169/oj)) and the German additive labels ([§ 5 (1) LMZDV](https://www.gesetze-im-internet.de/lmzdv/__5.html)) as typed data with helpers – in German, English, Turkish, Arabic (RTL), Italian and Greek.
+The 14 EU food allergens ([Regulation (EU) No 1169/2011, Annex II](https://eur-lex.europa.eu/eli/reg/2011/1169/oj)) and the German additive labels ([§ 5 (1) LMZDV](https://www.gesetze-im-internet.de/lmzdv/__5.html)) as typed data with helpers – in German, English, Turkish, Arabic (RTL), Italian, Greek and Spanish.
 
 - Zero dependencies, ESM + CommonJS, TypeScript types
 - Works in the browser, Node, Angular, React, Vue – anything

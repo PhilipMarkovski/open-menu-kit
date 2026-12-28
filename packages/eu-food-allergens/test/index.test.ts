@@ -120,6 +120,7 @@ describe('helpers', () => {
     expect(isAllergenId('milk')).toBe(true);
     expect(isAllergenId('chocolate')).toBe(false);
     expect(isLang('ar')).toBe(true);
+    expect(isLang('es')).toBe(true);
     expect(isLang('fr')).toBe(false);
     expect(() => getAllergen('chocolate' as AllergenId)).toThrow(TypeError);
   });
@@ -132,9 +133,11 @@ describe('helpers', () => {
   it('marks drafts honestly', () => {
     expect(translationStatus.de).toBe('source');
     expect(translationStatus.ar).toBe('needs-review');
+    expect(translationStatus.es).toBe('needs-review');
   });
 
   it('returns labels', () => {
     expect(allergenLabel('lupin', 'it')).toBe('Lupini');
+    expect(allergenLabel('lupin', 'es')).toBe('Altramuces');
   });
 });

@@ -8,7 +8,7 @@
     },
     "currency": "EUR",
     "defaultLang": "de",
-    "languages": ["de", "en", "tr", "ar", "it", "el"]
+    "languages": ["de", "en", "tr", "ar", "it", "el", "es"]
   },
   "categories": [
     {

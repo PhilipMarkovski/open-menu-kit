@@ -2,7 +2,7 @@
 
 Open-source building blocks for small, independent restaurants:
 
-- **[`eu-food-allergens`](packages/eu-food-allergens)** – the 14 EU food allergens and the German additive labels as typed data, in **German, English, Turkish, Arabic, Italian and Greek**. Zero dependencies, framework-agnostic.
+- **[`eu-food-allergens`](packages/eu-food-allergens)** – the 14 EU food allergens and the German additive labels as typed data, in **German, English, Turkish, Arabic, Italian, Greek and Spanish**. Zero dependencies, framework-agnostic.
 - **[Digital menu](apps/menu)** ([live demo](https://philipmarkovski.github.io/open-menu-kit/?tisch=5)) – a free, static, multilingual menu with an allergen filter. One JSON file, no backend, hostable for free on GitHub Pages or Cloudflare Pages. Works with a QR code or NFC tag on the table.
 
 <p>
@@ -70,7 +70,7 @@ The letter codes A–N and number codes 1–14 are common conventions on German 
 ## Roadmap
 
 - [ ] Native-speaker review of TR, AR, IT, EL
-- [ ] More languages (e.g. FR, ES, PL, UK)
+- [ ] More languages (e.g. FR, PL, UK)
 - [ ] Icons for all 14 allergens (own SVGs, MIT)
 - [ ] Angular and React components
 - [ ] Print view of the menu (A4 / table card)
